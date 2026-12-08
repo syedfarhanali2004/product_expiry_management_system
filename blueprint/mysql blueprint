@@ -1,0 +1,18 @@
+#database name
+product_expiry_management_system
+
+#table name
+medical_inventory
+
+#table columns
+1.sl_no = auto_increment primary key starts from 1 
+2.batch_no = unique not null for every product_name so may be same product have different batches with different dates
+3.product_name = its a product_name
+4.qty = it show quantity of product
+5.type = it show type of a product like capsule ,syrup,sirenge,ect
+6.category = it show why it need to use like for cold,fever,painkiller etc 
+7.age_group = it show the age group of the product which age people should use this product
+8.purchasing_date = it show the purchasing date of the product
+9.manufacturing_date = it show the manufacturing date of the product
+10.expiry_date = it show the expiry date of the product
+11.status = it show wheather the product is expired or not expired
