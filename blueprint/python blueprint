@@ -1,0 +1,25 @@
+#project name
+product expiry management system
+    #files
+    1.connection.py
+           #internal data
+           1.connecting python to MySQL database
+    2.program.py
+           #crud operation
+           1.add_data code
+           2.read_data code from table
+           3.update_data code from table
+           4.delete_data code from table
+    3.choice.py
+           #connecting with main.py
+           1.giving options to user to perform crud work
+
+
+
+
+
+
+
+
+
+

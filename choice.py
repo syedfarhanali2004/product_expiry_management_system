@@ -1,4 +1,4 @@
-from main import *
+from program import *
 
 def selection():
                print('1=add_data')
